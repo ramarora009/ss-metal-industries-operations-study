@@ -12,7 +12,11 @@ The study highlights how layout and record-keeping can limit output alongside ma
 
 ## Report
 
-[Open the original report](https://ramarora09.com/documents/SS_Metal_Industries_Operations_Study.pdf).
+[Open the report in this repository](documents/SS_Metal_Industries_Operations_Study.pdf) · [Portfolio copy](https://ramarora09.com/documents/SS_Metal_Industries_Operations_Study.pdf).
+
+## Project preview
+
+![Process flowchart of the workshop from receiving castings through milling, turning, drilling, inspection with a rework loop, finishing, packing and dispatch](assets/projects/ss-metal-process-flow.png)
 
 ## Portfolio and attribution
 
